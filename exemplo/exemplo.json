@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "Vertical stack strike",
+      "success": 0.82,
+      "distance_m": 18,
+      "wind_kmh": 10,
+      "difficulty": 4
+    },
+    {
+      "name": "Horizontal flow reset",
+      "success": 0.9,
+      "distance_m": 9,
+      "wind_kmh": 12,
+      "difficulty": 3
+    },
+    {
+      "name": "Huck to the end zone",
+      "success": 0.48,
+      "distance_m": 38,
+      "wind_kmh": 14,
+      "difficulty": 8
+    },
+    {
+      "name": "Break-side flick",
+      "success": 0.66,
+      "distance_m": 14,
+      "wind_kmh": 16,
+      "difficulty": 6
+    }
+  ]
+}
